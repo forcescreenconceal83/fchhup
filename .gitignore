@@ -1,0 +1,24 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Rust
+target/
+Cargo.lock
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Output artifacts
+output/
+reports/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+.pytest_cache/
+.ruff_cache/
+DESIGN_MEMORY.md
+DESIGN_PLAN.md
